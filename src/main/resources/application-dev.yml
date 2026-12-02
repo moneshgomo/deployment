@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: deployment
+server:
+  port: 7000
+
+
