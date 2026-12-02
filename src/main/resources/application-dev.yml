@@ -5,3 +5,5 @@ server:
   port: 7000
 
 
+# https://barkavi-app.onrender.com
+# http://localhost:7000/hello
